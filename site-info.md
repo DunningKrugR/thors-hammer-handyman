@@ -34,7 +34,7 @@ Fill in the fields below. Once complete, the values can be copied into `index.ht
 | **State** | [State] | MI |
 | **ZIP / Postal Code** | [00000] | |
 | **Service radius** | _[e.g. "Within 30 miles of [City]"]_ | |
-| **Areas served** | _[List neighborhoods, towns, or counties]_ | Lincoln Park, MI and surrounding areas |
+| **Areas served** | _[List neighborhoods, towns, or counties]_ | Lincoln Park, Southgate, Allen Park, Melvindale, Wyandotte, Ecorse, Taylor, River Rouge |
 
 ---
 
@@ -90,10 +90,10 @@ Check or edit the list. Add/remove items as needed.
 
 | Item | Notes |
 |------|-------|
-| **Domain name** | _[TBD — e.g. thorshammerhandyman.com, ryanoverfield.com]_ |
-| **Registrar** | _[e.g. Namecheap, Google Domains, Cloudflare]_ |
-| **Hosting** | GitHub Pages (free static hosting) |
-| **Custom domain setup** | Point domain DNS to GitHub Pages after repo is created |
+| **Domain name** | thorshammer.services |
+| **Registrar** | Porkbun |
+| **Hosting** | GitHub Pages |
+| **Custom domain setup** | Live at https://thorshammer.services/ |
 
 ### GitHub Pages Setup (when ready)
 
