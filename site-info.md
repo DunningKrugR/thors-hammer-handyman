@@ -20,7 +20,7 @@ Fill in the fields below. Once complete, the values can be copied into `index.ht
 | Field | Placeholder | Your Value |
 |-------|-------------|------------|
 | **Phone** | (555) 555-0100 | 734-512-3805 |
-| **Email** | ryan@example.com | Ryan@thorshammer.services |
+| **Email** | ryan@example.com | contact@thorshammer.services |
 | **Text / SMS OK?** | Yes / No | |
 | **Preferred contact method** | Phone / Email / Text | |
 

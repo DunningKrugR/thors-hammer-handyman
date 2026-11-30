@@ -3,7 +3,7 @@
 **Business:** Thor's Hammer Handyman  
 **Owner:** Ryan Overfield  
 **Phone:** 734-512-3805  
-**Email:** Ryan@thorshammer.services  
+**Email:** contact@thorshammer.services  
 **Website:** https://thorshammer.services/  
 **Primary city:** Lincoln Park, MI
 
