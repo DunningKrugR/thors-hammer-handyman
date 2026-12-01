@@ -24,13 +24,21 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Assemble public site
+        run: |
+          mkdir -p public_site/areas
+          cp .nojekyll index.html site.css sitemap.xml robots.txt public_site/
+          cp thorsamll.png "signal-2025-01-01-180916.png" logo-badge-400.png logo-badge-800.png \
+            og-image.png favicon.ico favicon-32x32.png apple-touch-icon.png public_site/
+          cp areas/*.html public_site/areas/
+
       - name: Setup Pages
         uses: actions/configure-pages@v5
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+          path: public_site
 
       - name: Deploy to GitHub Pages
         id: deployment

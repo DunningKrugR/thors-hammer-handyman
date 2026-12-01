@@ -1,4 +1,7 @@
 User-agent: *
 Allow: /
+Disallow: /Notes/
+Disallow: /site-info.md
+Disallow: /README.md
 
 Sitemap: https://thorshammer.services/sitemap.xml
