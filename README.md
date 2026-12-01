@@ -1,4 +1,4 @@
-# Thor's Hammer Handyman
+# Thor's Hammer
 
 Single-page website for **Ryan Overfield** — local handyman services.
 

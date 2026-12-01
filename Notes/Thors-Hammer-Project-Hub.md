@@ -1,9 +1,10 @@
 # Thor's Hammer project hub
 
-**Client:** Thor's Hammer Handyman (Ryan Overfield)  
+**Client:** Thor's Hammer (Thors Hammer Construction LLC, Ryan Overfield)  
+**Brand / DBA:** "Thor's Hammer". Ryan to file Michigan Form 541 Certificate of Assumed Name ($25, online via LARA)  
 **Site:** [thorshammer.services](https://thorshammer.services/)  
 **Engagement:** One-off ~$500 month (not retainer)  
-**Last updated:** 2026-11-27
+**Last updated:** 2026-11-29
 
 **Purpose:** Snapshot of the one-off month: Google recognition, GBP, local SEO, letters rolled in.
 
@@ -17,7 +18,8 @@
 | GitHub Pages | Live; github.io redirects to custom domain |
 | Site local SEO pass | In progress 2026-11-27 (H1, service area, FAQ, schema, copy) |
 | Google Search Console | Not started (needs Ryan Google account) |
-| Google Business Profile | Not started (needs Ryan; see GBP checklist) |
+| Business email | Live: contact@thorshammer.services (Porkbun), forwards to Ryan's Gmail with label; Gmail sends as contact@ |
+| Google Business Profile | Not created yet (2026-11-30: contact@ account shows "Add business"; the 2026-11-29 "verified" was likely the Google account email code). Create + verify next |
 | Citations / directories | Not started |
 | Letters | Rolled into fee; pending Ryan materials / Michael delivery |
 

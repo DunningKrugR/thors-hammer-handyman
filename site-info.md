@@ -1,4 +1,4 @@
-# Thor's Hammer Handyman — Site Information
+# Thor's Hammer — Site Information
 
 Fill in the fields below. Once complete, the values can be copied into `index.html` (or we can wire up a build step later).
 
@@ -8,7 +8,8 @@ Fill in the fields below. Once complete, the values can be copied into `index.ht
 
 | Field | Value |
 |-------|-------|
-| **Business Name** | Thor's Hammer Handyman |
+| **Business Name** | Thor's Hammer |
+| **Legal Name** | Thors Hammer Construction LLC (DBA "Thor's Hammer" to be filed) |
 | **Owner / Handyman** | Ryan Overfield |
 | **Tagline** | _[e.g. "Dependable home repair done right"]_ |
 | **Short Bio** | _[2–3 sentences about Ryan — experience, approach, what makes him different]_ |

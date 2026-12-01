@@ -1,6 +1,6 @@
 # Google Business Profile setup checklist
 
-**Business:** Thor's Hammer Handyman  
+**Business:** Thor's Hammer  
 **Owner:** Ryan Overfield  
 **Phone:** 734-512-3805  
 **Email:** contact@thorshammer.services  
@@ -15,7 +15,7 @@ Use this when creating or claiming the listing at [business.google.com](https://
 
 | Field | Value |
 |-------|-------|
-| Exact business name on GBP | Thor's Hammer Handyman |
+| Exact business name on GBP | Thor's Hammer |
 | Primary category | Handyman |
 | Secondary categories | _[e.g. Carpenter, Plumber (if accurate)]_ |
 | Listing type | Service-area business (no storefront) / Storefront |
@@ -31,7 +31,7 @@ Use this when creating or claiming the listing at [business.google.com](https://
 ## Create / claim steps
 
 1. Go to [business.google.com](https://business.google.com/) signed into Ryan's Google account.
-2. Add business → enter **Thor's Hammer Handyman**.
+2. Add business → enter **Thor's Hammer**.
 3. Choose category **Handyman** (add secondaries only if true).
 4. If you do **not** have a public shop: select that customers visit you / you go to customers as fits Google's prompts (service-area style).
 5. Set service area to Lincoln Park + the cities above (or your real radius).
@@ -48,7 +48,7 @@ Use this when creating or claiming the listing at [business.google.com](https://
 
 ## Suggested business description (paste and edit)
 
-Thor's Hammer Handyman provides home repair and handyman services in Lincoln Park, MI and surrounding Downriver communities. Owner Ryan Overfield handles general repairs, plumbing and fixtures, basic electrical, tiling, carpentry, and assembly or mounting. Available 24/7 by appointment. Call 734-512-3805 for a free estimate.
+Thor's Hammer provides home repair and handyman services in Lincoln Park, MI and surrounding Downriver communities. Owner Ryan Overfield handles general repairs, plumbing and fixtures, basic electrical, tiling, carpentry, and assembly or mounting. Available 24/7 by appointment. Call 734-512-3805 for a free estimate.
 
 ---
 
@@ -56,7 +56,7 @@ Thor's Hammer Handyman provides home repair and handyman services in Lincoln Par
 
 | Field | Exact string |
 |-------|--------------|
-| Name | Thor's Hammer Handyman |
+| Name | Thor's Hammer |
 | Phone | 734-512-3805 |
 | Website | https://thorshammer.services/ |
 | Area | Lincoln Park, MI |
