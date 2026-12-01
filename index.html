@@ -400,14 +400,20 @@
         });
       }
 
-      if ('IntersectionObserver' in window) {
-        var observer = new IntersectionObserver(function (entries) {
-          entries.forEach(function (entry) {
-            if (entry.isIntersecting) setActive(entry.target.id);
-          });
-        }, { rootMargin: '-40% 0px -50% 0px', threshold: 0 });
-        sections.forEach(function (section) { observer.observe(section); });
+      function updateActive() {
+        var marker = window.innerHeight * 0.28;
+        var current = sections[0];
+        for (var i = 0; i < sections.length; i++) {
+          if (sections[i].getBoundingClientRect().top <= marker) {
+            current = sections[i];
+          }
+        }
+        if (current) setActive(current.id);
       }
+
+      window.addEventListener('scroll', updateActive, { passive: true });
+      window.addEventListener('resize', updateActive);
+      updateActive();
     })();
   </script>
 
