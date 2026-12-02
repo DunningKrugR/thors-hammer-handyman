@@ -4,7 +4,7 @@
 **Brand / DBA:** "Thor's Hammer". Ryan to file Michigan Form 541 Certificate of Assumed Name ($25, online via LARA)  
 **Site:** [thorshammer.services](https://thorshammer.services/)  
 **Engagement:** One-off ~$500 month (not retainer)  
-**Last updated:** 2026-11-29
+**Last updated:** 2026-12-01
 
 **Purpose:** Snapshot of the one-off month: Google recognition, GBP, local SEO, letters rolled in.
 
@@ -16,10 +16,10 @@
 |------|--------|
 | Custom domain | Live (`https://thorshammer.services/`) |
 | GitHub Pages | Live; github.io redirects to custom domain |
-| Site local SEO pass | In progress 2026-11-27 (H1, service area, FAQ, schema, copy) |
-| Google Search Console | Not started (needs Ryan Google account) |
+| Site local SEO pass | Updated 2026-12-01: public focus is Downriver + greater Detroit Metro within 15 miles. Lincoln Park soft-removed from lead marketing. Cabinet installation added. |
+| Google Search Console | Domain TXT record is live. Verify click and sitemap submit still need the Google account. |
 | Business email | Live: contact@thorshammer.services (Porkbun), forwards to Ryan's Gmail with label; Gmail sends as contact@ |
-| Google Business Profile | Not created yet (2026-11-30: contact@ account shows "Add business"; the 2026-11-29 "verified" was likely the Google account email code). Create + verify next |
+| Google Business Profile | Submitted 2026-11-30 as "Thor's Hammer" (contact@ owner). Google review in progress, up to 5 days (expect by ~2026-12-05). No edits during review |
 | Citations / directories | Not started |
 | Letters | Rolled into fee; pending Ryan materials / Michael delivery |
 
