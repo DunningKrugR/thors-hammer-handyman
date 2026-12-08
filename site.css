@@ -1,4 +1,4 @@
-:root {
+﻿:root {
   --bg-dark: #141414;
   --bg-card: #1e1e1e;
   --bg-elevated: #262626;
@@ -136,7 +136,7 @@ nav a.active {
   font-size: 1.25rem;
   padding: 0.35rem 0.6rem;
   cursor: pointer;
-  border-radius: 4px;
+  border-radius: 0;
 }
 
 /* Hero */
@@ -191,6 +191,7 @@ nav a.active {
   text-transform: uppercase;
   padding: 0.85rem 2rem;
   border: none;
+  border-radius: 0;
   cursor: pointer;
   transition: transform 0.2s, box-shadow 0.2s;
 }
@@ -256,7 +257,7 @@ section:nth-child(even) {
 .about-badge {
   background: var(--bg-elevated);
   border: 1px solid var(--border);
-  border-radius: 6px;
+  border-radius: 0;
   padding: 2rem;
   text-align: center;
 }
@@ -295,7 +296,7 @@ section:nth-child(even) {
   letter-spacing: 0.08em;
   text-transform: uppercase;
   border: 1px solid var(--border);
-  border-radius: 4px;
+  border-radius: 0;
   padding: 0;
   background: var(--bg-elevated);
 }
@@ -321,7 +322,7 @@ section:nth-child(even) {
 .faq-item {
   background: var(--bg-elevated);
   border: 1px solid var(--border);
-  border-radius: 6px;
+  border-radius: 0;
   padding: 1.25rem 1.4rem;
 }
 
@@ -345,7 +346,7 @@ section:nth-child(even) {
 .service-card {
   background: var(--bg-elevated);
   border: 1px solid var(--border);
-  border-radius: 6px;
+  border-radius: 0;
   padding: 1.75rem 1.5rem;
   transition: border-color 0.2s, transform 0.2s;
 }
@@ -405,7 +406,7 @@ a.service-card-link h3 {
   padding: 1rem 1.25rem;
   background: var(--bg-elevated);
   border: 1px solid var(--border);
-  border-radius: 6px;
+  border-radius: 0;
 }
 
 .contact-item .icon {
@@ -432,7 +433,7 @@ a.service-card-link h3 {
 .contact-cta {
   background: var(--bg-elevated);
   border: 1px solid var(--border);
-  border-radius: 6px;
+  border-radius: 0;
   padding: 2rem;
   display: flex;
   flex-direction: column;
@@ -477,7 +478,7 @@ footer .brand {
 .expect-card {
   background: var(--bg-elevated);
   border: 1px solid var(--border);
-  border-radius: 6px;
+  border-radius: 0;
   padding: 1.5rem 1.35rem;
 }
 
@@ -566,7 +567,7 @@ footer .brand {
 .contact-form {
   background: var(--bg-elevated);
   border: 1px solid var(--border);
-  border-radius: 6px;
+  border-radius: 0;
   padding: 1.5rem;
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -594,7 +595,7 @@ footer .brand {
   width: 100%;
   background: var(--bg-dark);
   border: 1px solid var(--border);
-  border-radius: 4px;
+  border-radius: 0;
   color: var(--silver-bright);
   padding: 0.7rem 0.8rem;
   font: inherit;
@@ -708,3 +709,4 @@ footer .brand {
     text-align: center;
   }
 }
+
