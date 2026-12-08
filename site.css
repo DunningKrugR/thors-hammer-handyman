@@ -371,6 +371,20 @@ section:nth-child(even) {
   font-size: 0.95rem;
 }
 
+a.service-card-link {
+  color: inherit;
+  display: block;
+}
+
+a.service-card-link:hover {
+  color: inherit;
+  border-color: #666;
+}
+
+a.service-card-link h3 {
+  color: var(--silver-bright);
+}
+
 /* Contact */
 .contact-grid {
   display: grid;
@@ -523,6 +537,107 @@ footer .brand {
   margin-top: 0.4rem;
 }
 
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  justify-content: center;
+}
+
+.btn-secondary {
+  background: transparent;
+  color: var(--silver-bright);
+  border: 1px solid var(--border);
+}
+
+.btn-secondary:hover {
+  border-color: #666;
+  color: #fff;
+  background: var(--bg-elevated);
+}
+
+.area-note {
+  text-align: center;
+  color: var(--silver-dim);
+  margin-top: 1.5rem;
+  font-size: 0.98rem;
+}
+
+.contact-form {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 1.5rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.contact-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-size: 0.9rem;
+  color: var(--silver-dim);
+}
+
+.contact-form .optional {
+  font-size: 0.8rem;
+  color: var(--silver-dim);
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  width: 100%;
+  background: var(--bg-dark);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  color: var(--silver-bright);
+  padding: 0.7rem 0.8rem;
+  font: inherit;
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+  outline: 1px solid #666;
+  border-color: #666;
+}
+
+.contact-form .full-width {
+  grid-column: 1 / -1;
+}
+
+.contact-form .botcheck {
+  display: none !important;
+}
+
+.form-status {
+  grid-column: 1 / -1;
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--silver);
+}
+
+.form-status-success {
+  color: #b6d7a8;
+}
+
+.form-status-error {
+  color: #f5c6c6;
+}
+
+.sticky-call {
+  display: none;
+}
+
+.landing-page {
+  padding-bottom: 0;
+}
+
 /* Responsive */
 @media (max-width: 768px) {
   .nav-toggle {
@@ -565,5 +680,31 @@ footer .brand {
 
   .hero {
     padding: 3.5rem 0 3rem;
+  }
+
+  .contact-form {
+    grid-template-columns: 1fr;
+  }
+
+  .landing-page {
+    padding-bottom: 4.5rem;
+  }
+
+  .sticky-call {
+    display: block;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 120;
+    padding: 0.75rem 1rem calc(0.75rem + env(safe-area-inset-bottom));
+    background: rgba(20, 20, 20, 0.96);
+    border-top: 1px solid var(--border);
+    backdrop-filter: blur(8px);
+  }
+
+  .sticky-call .btn {
+    width: 100%;
+    text-align: center;
   }
 }
