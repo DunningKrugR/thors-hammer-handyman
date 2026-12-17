@@ -8,6 +8,43 @@
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
   </script>
+  <!-- Google Ads tag (gtag.js) AW-18635664551 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18635664551"></script>
+  <script>
+    gtag('config', 'AW-18635664551');
+    // Website call conversion. 734-512-3805 is the number printed on the page.
+    // Google replaces it with a forwarding number and records the call.
+    gtag('config', 'AW-18635664551/cTRICPeeps0dEKfZlrZF', {
+      'phone_conversion_number': '734-512-3805'
+    });
+    // This account tag ignores a second config, so start the same call
+    // loader that config would have started.
+    (function () {
+      if (window._googWcmAk) return;
+      window._googWcmImpl = window._googWcmImpl || function () {
+        (window._googWcmImpl.q = window._googWcmImpl.q || []).push(arguments);
+      };
+      window._googWcmAk = '18635664551';
+      var loader = document.createElement('script');
+      loader.async = true;
+      loader.src = 'https://www.gstatic.com/wcm/loader.js';
+      document.head.appendChild(loader);
+      window._googWcmImpl(2, undefined, {
+        ak: '18635664551',
+        cl: 'cTRICPeeps0dEKfZlrZF',
+        autoreplace: '734-512-3805',
+        npa: '0'
+      }, '734-512-3805', 0, new Date().getTime());
+    })();
+
+    window.thReportEstimateFormSuccess = function () {
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({ event: 'estimate_form_success' });
+      gtag('event', 'conversion', {
+        'send_to': 'AW-18635664551/io78CPqeps0dEKfZlrZF'
+      });
+    };
+  </script>
 
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">

@@ -8,6 +8,43 @@
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
   </script>
+  <!-- Google Ads tag (gtag.js) AW-18635664551 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18635664551"></script>
+  <script>
+    gtag('config', 'AW-18635664551');
+    // Website call conversion. 734-512-3805 is the number printed on the page.
+    // Google replaces it with a forwarding number and records the call.
+    gtag('config', 'AW-18635664551/cTRICPeeps0dEKfZlrZF', {
+      'phone_conversion_number': '734-512-3805'
+    });
+    // This account tag ignores a second config, so start the same call
+    // loader that config would have started.
+    (function () {
+      if (window._googWcmAk) return;
+      window._googWcmImpl = window._googWcmImpl || function () {
+        (window._googWcmImpl.q = window._googWcmImpl.q || []).push(arguments);
+      };
+      window._googWcmAk = '18635664551';
+      var loader = document.createElement('script');
+      loader.async = true;
+      loader.src = 'https://www.gstatic.com/wcm/loader.js';
+      document.head.appendChild(loader);
+      window._googWcmImpl(2, undefined, {
+        ak: '18635664551',
+        cl: 'cTRICPeeps0dEKfZlrZF',
+        autoreplace: '734-512-3805',
+        npa: '0'
+      }, '734-512-3805', 0, new Date().getTime());
+    })();
+
+    window.thReportEstimateFormSuccess = function () {
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({ event: 'estimate_form_success' });
+      gtag('event', 'conversion', {
+        'send_to': 'AW-18635664551/io78CPqeps0dEKfZlrZF'
+      });
+    };
+  </script>
 
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -363,6 +400,8 @@
       var statusEl = document.getElementById('form-status');
       if (!form || !statusEl) return;
 
+      var sending = false;
+
       form.addEventListener('submit', function (event) {
         var keyInput = form.querySelector('input[name="access_key"]');
         var key = keyInput && keyInput.value ? keyInput.value.trim() : '';
@@ -376,6 +415,8 @@
         }
 
         event.preventDefault();
+        if (sending) return;
+        sending = true;
         statusEl.hidden = false;
         statusEl.className = 'form-status';
         statusEl.textContent = 'Sending...';
@@ -387,10 +428,13 @@
         })
           .then(function (response) { return response.json().then(function (data) { return { ok: response.ok, data: data }; }); })
           .then(function (result) {
-            if (result.ok) {
+            if (result.ok && result.data && result.data.success) {
               form.reset();
               statusEl.className = 'form-status form-status-success';
               statusEl.textContent = 'Thanks. Ryan will follow up soon. For faster help, call 734-512-3805.';
+              if (typeof window.thReportEstimateFormSuccess === 'function') {
+                window.thReportEstimateFormSuccess();
+              }
             } else {
               statusEl.className = 'form-status form-status-error';
               statusEl.textContent = (result.data && result.data.message) || 'Could not send the form. Please call 734-512-3805.';
@@ -399,6 +443,9 @@
           .catch(function () {
             statusEl.className = 'form-status form-status-error';
             statusEl.textContent = 'Could not send the form. Please call 734-512-3805.';
+          })
+          .then(function () {
+            sending = false;
           });
       });
     })();
