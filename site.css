@@ -183,6 +183,23 @@ nav a.active {
   font-size: 1.1rem;
 }
 
+.hero p.hero-points {
+  max-width: 42rem;
+  margin-bottom: 1.15rem;
+  font-size: 1.05rem;
+  color: var(--silver-bright);
+}
+
+.hero p.hero-points a {
+  color: var(--yellow);
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.hero p.hero-points a:hover {
+  color: #fff;
+}
+
 .btn {
   display: inline-block;
   font-family: 'Oswald', sans-serif;
