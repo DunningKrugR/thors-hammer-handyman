@@ -576,6 +576,7 @@
         <p>Call Ryan, or send a short note for a free estimate.</p>
         <ul class="direct" role="list">
           <li class="direct__call"><a class="btn btn--primary btn--lg phone-pill" href="tel:+17345123805" aria-label="Call 734-512-3805"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg><span class="phone-num">734-512-3805</span></a></li>
+          <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-message"/></svg><span>Text <a href="sms:+17345123805">734-512-3805</a></span></li>
           <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-mail"/></svg><a href="mailto:contact@thorshammer.services">contact@thorshammer.services</a></li>
           <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-pin"/></svg><span>Downriver and nearby Detroit Metro communities</span></li>
           <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-clock"/></svg><span>Calls answered 24/7</span></li>
@@ -604,7 +605,7 @@
             </select>
           </div>
           <div class="field field--wide"><label for="f-message">Short description</label><textarea id="f-message" name="message" maxlength="3000" required placeholder="Drywall, faucet, water heater, mounting, etc."></textarea></div>
-          <p class="form-legal field--wide">By submitting, you agree we may contact you by phone, text, or email about this request. See our <a class="privacy-link" href="privacy.html">Privacy Policy</a>.</p>
+          <p class="form-legal field--wide">By submitting, you agree Thor's Hammer may contact you about this request by call, text, or email. Message and data rates may apply. Reply STOP to opt out of texts. See our <a class="privacy-link" href="privacy.html">Privacy Policy</a>.</p>
           <div class="form-actions">
             <button class="btn btn--primary btn--lg" type="submit">Send Estimate Request</button>
             <p class="form-status" id="form-status" role="status" aria-live="polite" data-form-status hidden></p>
@@ -658,6 +659,7 @@
         <h2>Contact</h2>
         <ul>
           <li><a href="tel:+17345123805">734-512-3805</a></li>
+          <li><a href="sms:+17345123805">Text 734-512-3805</a></li>
           <li><a href="mailto:contact@thorshammer.services">contact@thorshammer.services</a></li>
         </ul>
       </div>
@@ -679,8 +681,9 @@
   </div>
 </footer>
 
-<nav class="callbar" aria-label="Call Thor's Hammer">
+<nav class="callbar" aria-label="Call or text Thor's Hammer">
   <a class="btn btn--primary phone-pill" href="tel:+17345123805" aria-label="Call 734-512-3805"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg><span class="phone-num">734-512-3805</span></a>
+  <a class="btn btn--secondary" href="sms:+17345123805"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-message"/></svg>Text</a>
 </nav>
 <script>
     (function () {
