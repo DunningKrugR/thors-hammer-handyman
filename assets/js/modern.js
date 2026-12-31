@@ -6,6 +6,51 @@
   var doc = document;
   var root = doc.documentElement;
 
+  /* Google call tracking may rewrite any visible 734-512-3805 text.
+     Keep every Text link on sms:+17345123805 and keep its label on that number. */
+  (function () {
+    var smsHref = 'sms:+17345123805';
+    var callNumber = '734-512-3805';
+    var numberPattern = /\(?\d{3}\)?[^0-9]{0,3}\d{3}[^0-9]{0,3}\d{4}/;
+    var restoring = false;
+    function restoreNumberText(holder) {
+      var walker = doc.createTreeWalker(holder, NodeFilter.SHOW_TEXT);
+      var node;
+      while ((node = walker.nextNode())) {
+        var parentLink = node.parentNode && node.parentNode.closest ? node.parentNode.closest('a') : null;
+        if (parentLink && parentLink.getAttribute('href') && parentLink.getAttribute('href').indexOf('tel:') === 0) continue;
+        if (node.data.indexOf(callNumber) === -1 && numberPattern.test(node.data)) {
+          node.data = node.data.replace(numberPattern, callNumber);
+        }
+      }
+    }
+    function restoreSmsLinks() {
+      if (restoring) return;
+      restoring = true;
+      var links = doc.querySelectorAll('a[href^="sms:"]');
+      for (var i = 0; i < links.length; i++) {
+        var link = links[i];
+        if (link.getAttribute('href') !== smsHref) link.setAttribute('href', smsHref);
+        restoreNumberText(link);
+      }
+      var kept = doc.querySelectorAll('[data-keep-text-number]');
+      for (var j = 0; j < kept.length; j++) restoreNumberText(kept[j]);
+      restoring = false;
+    }
+    restoreSmsLinks();
+    if (window.MutationObserver) {
+      new MutationObserver(restoreSmsLinks).observe(root, {
+        subtree: true,
+        childList: true,
+        characterData: true,
+        attributes: true,
+        attributeFilter: ['href']
+      });
+    }
+    window.setTimeout(restoreSmsLinks, 1000);
+    window.setTimeout(restoreSmsLinks, 3000);
+  })();
+
   /* Menu */
   var button = doc.querySelector('[data-menu-button]');
   var nav = doc.querySelector('[data-nav]');
