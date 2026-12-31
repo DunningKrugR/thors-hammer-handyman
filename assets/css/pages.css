@@ -1,0 +1,73 @@
+/* Extra styles for city pages, water heaters, and the privacy policy.
+   Uses the same colors, corners and spacing as modern.css. */
+
+/* Breadcrumbs and title actions */
+.breadcrumb { margin: 0 0 0.9rem; font-size: 0.95rem; color: #c9ced3; }
+.breadcrumb a { color: #fff; text-underline-offset: 0.18em; }
+.page-title .city-title__tag { margin: 0.6rem 0 0; color: var(--accent); font-weight: 700; }
+.page-title .city-title__tag + p { margin-top: 0.75rem; }
+.page-title__actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.5rem; }
+.page-title .date-placeholder { color: var(--accent); font-weight: 700; }
+
+/* City pages */
+.city-grid { display: grid; gap: 2rem; align-items: start; }
+.city-text .city-sub { color: #333333; font-weight: 700; }
+.city-text h2 { margin-bottom: 0.5rem; }
+.check-list { list-style: none; margin: 1.25rem 0; padding: 1.1rem 1.25rem; background: var(--white); border-radius: var(--box-radius); display: grid; gap: 0.7rem; }
+.check-list li { display: grid; grid-template-columns: 1.5rem minmax(0, 1fr); gap: 0.6rem; align-items: start; }
+.check-list .icon { width: 1.35rem; height: 1.35rem; margin-top: 0.2rem; color: var(--ink); }
+.city-avail a { font-weight: 700; }
+.ph--city { min-height: 16rem; aspect-ratio: 4 / 3; display: flex; align-items: flex-end; justify-content: flex-start; padding: 1rem; border-radius: var(--box-radius); }
+.ph--city .ph__label { border-radius: 999px; }
+.nearby .towns a[aria-current="page"] { font-weight: 700; text-decoration-color: currentColor; }
+.nearby-foot { margin-top: 1.25rem; }
+@media (min-width: 56rem) {
+  .city-grid { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 3rem; }
+}
+
+/* Water heater page */
+.wh-hero { min-height: 0; }
+.wh-hero .hero__title { display: block; text-transform: uppercase; }
+.wh-hero .hero__title .hero__line { display: block; white-space: normal; }
+.wh-hero .hero__title .hero__line--accent { margin-top: 0.6rem; font-size: clamp(1.6rem, 1.1rem + 2vw, 2.6rem); }
+.wh-hero__points { margin: 1.1rem 0 0; font-weight: 700; color: var(--accent); }
+.wh-hero__lead { margin: 0.75rem 0 0; max-width: 46rem; color: #e3e7ea; }
+.wh-hero .hero__actions { margin-top: 1.5rem; }
+.wh-services .section-head p, .wh-expect .section-head p { max-width: 48rem; }
+.wh-cards .feature { background: var(--white); color: var(--ink); border-radius: var(--box-radius); padding: 1.35rem 1.4rem; border: 0; }
+.wh-cards .feature h3 { color: var(--ink); }
+.wh-cards .feature p { color: #333333; }
+.wh-expect { background: var(--black); color: #fff; border-top: 2px solid var(--accent); }
+.wh-expect h2, .wh-expect h3 { color: #fff; }
+.wh-expect .kicker { color: var(--accent); background: transparent; padding: 0; }
+.wh-expect .section-head p { color: #e3e7ea; }
+.wh-expect .feature { background: var(--white); color: var(--ink); border: 0; border-radius: var(--box-radius); padding: 1.35rem 1.4rem; }
+.wh-expect .feature h3 { color: var(--ink); }
+.wh-expect .feature p { color: #333333; }
+.faq-intro { color: #e3e7ea; }
+@media (min-width: 48rem) {
+  .wh-cards, .wh-expect .features { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+}
+
+/* Privacy policy */
+.policy-note { margin: 0 0 1.25rem; padding: 0.9rem 1.2rem; background: var(--black); color: #fff; border-radius: var(--box-radius); }
+.policy-note strong { color: var(--accent); }
+.policy-content { background: var(--white); color: var(--ink); border-radius: var(--box-radius); padding: clamp(1.25rem, 3vw, 2.5rem); max-width: 56rem; }
+.policy-content h2 { margin: 2rem 0 0.6rem; font-size: clamp(1.3rem, 1.1rem + 0.7vw, 1.7rem); }
+.policy-content h3 { margin: 1.25rem 0 0.4rem; font-size: 1.15rem; }
+.policy-content p, .policy-content li { color: #222222; }
+.policy-content ul { padding-left: 1.3rem; }
+.policy-content li + li { margin-top: 0.3rem; }
+.policy-content a { overflow-wrap: anywhere; }
+.policy-section { padding-block: clamp(2rem, 4vw, 3.5rem); }
+
+/* Page list */
+.pages-list { display: grid; gap: 1.25rem; }
+.pages-group { background: var(--white); color: var(--ink); border-radius: var(--box-radius); padding: 1.25rem 1.4rem; }
+.pages-group h2 { margin-top: 0; font-size: 1.35rem; }
+.pages-group ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.15rem 1.5rem; }
+.pages-group li a { display: inline-flex; align-items: center; min-height: 2.75rem; font-weight: 700; }
+.pages-group .live-url { font-weight: 400; color: #444; margin-left: 0.5rem; font-size: 0.92rem; }
+@media (min-width: 48rem) { .pages-group--cities ul { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+.wh-expect .section-head .kicker { color: var(--accent); }

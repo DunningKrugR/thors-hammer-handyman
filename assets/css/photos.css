@@ -1,0 +1,18 @@
+/* Job photos from Ryan's Google Drive.
+   Backgrounds only; the dark overlays on .hero__bg::after and .cta__bg::after are unchanged. */
+.hero__bg--home { background-image: url("../img/home-hero-desktop.webp"); background-size: cover; background-position: center; background-repeat: no-repeat; }
+.hero__bg--wh { background-image: url("../img/wh-hero-desktop.webp"); background-size: cover; background-position: center; background-repeat: no-repeat; }
+.hero__bg--tv { background-image: url("../img/tv-hero-desktop.webp"); background-size: cover; background-position: center; background-repeat: no-repeat; }
+.cta__bg { background-image: url("../img/cta-band-desktop.webp"); background-size: cover; background-position: center; background-repeat: no-repeat; }
+@media (max-width: 47.99rem) {
+  .hero__bg--home { background-image: url("../img/home-hero-phone.webp"); }
+  .hero__bg--wh { background-image: url("../img/wh-hero-phone.webp"); }
+  .hero__bg--tv { background-image: url("../img/tv-hero-phone.webp"); }
+  .cta__bg { background-image: url("../img/cta-band-phone.webp"); }
+}
+.photo-about { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: center; border-radius: var(--box-radius) var(--box-radius) 0 0; }
+@media (min-width: 56rem) {
+  .photo-about { flex: 1 1 0%; aspect-ratio: auto; min-height: 28rem; height: 0; }
+}
+.photo-city { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--box-radius); }
+.photo-about { object-position: 65% 80%; }
